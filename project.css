@@ -1,0 +1,123 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+#video{
+    position: fixed;
+    top: 0;
+    left:0;
+    width:100%;
+    object-fit: cover;
+    z-index: -1;
+    height: 850px;
+
+}
+
+  
+  body {
+    font-family: Arial, sans-serif;
+    background: #0d0d0d;
+    color: #fff;
+    line-height: 1.6;
+  }
+  
+  /* Hero Section */
+  .hero {
+    background: url("https://upload.wikimedia.org/wikipedia/en/5/57/The_Weeknd_-_After_Hours.png") center/cover no-repeat;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 5px #000;
+  }
+  
+  .hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+  }
+  
+  .btn {
+    padding: 10px 20px;
+    background: crimson;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+  }
+  
+  .btn:hover {
+    background: darkred;
+  }
+  
+  /* Songs Section */
+  .albums {
+    padding: 50px 20px;
+    text-align: center;
+    background: #1a1a1a;
+  }
+  
+  .albums h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  .album-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+  }
+  
+  .album img {
+    width: 100%;
+    border-radius: 10px;
+  }
+  
+  .album p {
+    margin-top: 10px;
+    font-size: 1rem;
+  }
+  
+  /* Tour Section */
+  .tour {
+    padding: 50px 20px;
+    text-align: center;
+    background: #111;
+  }
+  
+  .tour h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  .tour ul {
+    list-style: none;
+  }
+  
+  .tour li {
+    background: #333;
+    margin: 10px auto;
+    padding: 12px;
+    border-radius: 5px;
+    max-width: 400px;
+  }
+  
+  .tour li:hover {
+    background: crimson;
+  }
+  
+  /* Footer */
+  footer {
+    background: #000;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9rem;
+  }
+  
